@@ -1,0 +1,14 @@
+{
+  "columns": {
+    "sales": {"date": "date", "store_id": "store_id", "sku_id": "sku_id", "units": "units"},
+    "inventory": {"date": "date", "store_id": "store_id", "sku_id": "sku_id", "on_hand": "on_hand"},
+    "promotions": {"date": "date", "sku_id": "sku_id"},
+    "stores": {"store_id": "store_id", "format": "format", "city_tier": "city_tier"}
+  },
+  "model": {
+    "hazard": 0.0005, "distribution": "nb", "warmup_days": 56, "refit_days": 28, "history_days": 180,
+    "prior_days": 14, "use_calendar": true, "use_peer": false, "peer_days": 28, "peer_pseudo_units": 5,
+    "clean_history": true, "suspect_expected_units": 6, "reset_on_delivery": false, "demote_chain_drop": true
+  },
+  "budget": 20
+}
